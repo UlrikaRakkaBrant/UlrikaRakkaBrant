@@ -1,16 +1,16 @@
-## Hi there 👋
+## 👋 Hej! Jag är Ulrika
 
-<!--
-**UlrikaRakkaBrant/UlrikaRakkaBrant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Jag är fullstack-utvecklare med fokus på JavaScript och React, och ett särskilt intresse för användarnära produkter och tydlig kodstruktur.
 
-Here are some ideas to get you started:
+### 🔧 Tech jag jobbar med
+- JavaScript (ES6+), React
+- HTML, CSS, Styled Components
+- Node.js, REST API:er
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Utvalda projekt
+- **Happy Thoughts App** – React-app med API-integration och interaktion
+- **Movies App** – React + API, routing och dynamisk rendering
+- **Weather App** – Asynkron JavaScript och extern API-data
+
+📫 GitHub används som projektportfölj – hör gärna av dig!
